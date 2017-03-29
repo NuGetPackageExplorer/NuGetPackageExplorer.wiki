@@ -9,7 +9,7 @@ This is expected. We don't have a (paid) code signing certificate.
 
 ## Installing with ClickOnce failed
 
-Unfortunately ClickOnce / CodePlex is unstable. We see some sometimes http 500 errors from CodePlex when installing. Recommend to move to the [Chocolatey](https://www.microsoft.com/en-us/store/p/nuget-package-explorer/9wzdncrdmdm3)
+Unfortunately ClickOnce / CodePlex is unstable. We see some sometimes http 500 errors from CodePlex when installing. Recommend to move to the [Windows Store](https://www.microsoft.com/en-us/store/p/nuget-package-explorer/9wzdncrdmdm3) version.
 
 ## Windows Store version crashes on "Open a local package (Ctrl+O)"
 

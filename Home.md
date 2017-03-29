@@ -5,7 +5,7 @@ Welcome to the NuGetPackageExplorer wiki!
 
 ## I get a SmartScreen error
 
-This is expected. We don't have a (paid) code certificate.
+This is expected. We don't have a (paid) code signing certificate.
 
 ## Installing with ClickOnce failed
 

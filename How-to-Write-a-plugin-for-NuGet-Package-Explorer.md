@@ -46,11 +46,11 @@ internal class PdbViewer : IPackageContentViewer
 
 5. Next, you need to register your plugin with NuGet Package Explorer. Open Package Explorer, go to Tools menu and click on the Plugin Manager command. In the Plugin Manager dialog, click the Add button and select your plugin assembly. Note that you do NOT need to add the NuGetPackageExplorer.Types.dll assembly. That assembly is already loaded when Package Explorer runs. Click Close and you’re done.
 
-pluginmanager
+[[/images/pluginmanager.png]]
 
 6. Now every time you choose to view content of a .pdb file, your plugin will be invoked to provide the content/view for it.
 
-viewer
+[[/images/viewer.png]]
 
 ## New in NuGet Package Explorer 2.0
 

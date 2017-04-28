@@ -8,7 +8,7 @@ Following these steps to write a sample plugin.
 
 2. Now using NuGet, install the NuGetPackageExplorer.Types package into your project.
 
-extensionmanager
+[[/images/extensionmanager.png]]
 
 This package has a single assembly, NuGetPackageExplorer.Types.dll, which contains the contract types that plugins need to reference. The package also adds a class file named MyCustomContentViewer.cs to your project. This file contains the skeleton of a plugin class. 
 ```csharp

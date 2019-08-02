@@ -4,9 +4,9 @@ A plugin can declare what file extensions it can show contents of. At runtime, w
 
 Following these steps to write a sample plugin.
 
-1. Start by creating a C# class library project targeted at .NET framework 4.0 (either full or client profile). In 1.5, plugins classes have to be compiled into one single .dll file. Referencing other help assemblies is not supported (yet.)
+1. Start by creating a C# class library project targeted .NET framework 4.6.1. 
 
-2. Now using NuGet, install the NuGetPackageExplorer.Types package into your project.
+2. Now using NuGet, install the NuGetPackageExplorer.Types 4.5.26+ package into your project.
 
 [[/images/extensionmanager.png]]
 
@@ -69,7 +69,7 @@ To write a custom package command, create a class which implements the interface
 [PackageCommandMetadata("My custom command")]
 internal class MyCustomPackageCommand : IPackageCommand 
 {
-    public void Execute(IPackage package) 
+    public void Execute(IPackage package, string packagePath)
     {
         throw new NotImplementedException();
     }
@@ -85,11 +85,12 @@ To write a custom package rule, create a class which implements the interface IP
 [Export(typeof(IPackageRule))]
 internal class MyCustomPackageRule : IPackageRule 
 {
-    public IEnumerable<PackageIssue> Validate(IPackage package) 
+    public IEnumerable<PackageIssue> Validate(IPackage package, string packageFileName)
     {
         throw new NotImplementedException();
     }
 }
+
 ```
 When user clicks the Analyze Package command for the first time, all registered rules, including yours, are instantiated and the Validate() methods are called. From inside the method, again you have access to an instance of IPackage similar to the case of custom package command above.
 

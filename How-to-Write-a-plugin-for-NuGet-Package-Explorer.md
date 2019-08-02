@@ -42,9 +42,9 @@ internal class PdbViewer : IPackageContentViewer
 }
 ```
 
-4. Now compile your project to get the assembly.
+4. Now compile your project and create a NuGet package.
 
-5. Next, you need to register your plugin with NuGet Package Explorer. Open Package Explorer, go to Tools menu and click on the Plugin Manager command. In the Plugin Manager dialog, click the Add button and select your plugin assembly. Note that you do NOT need to add the NuGetPackageExplorer.Types.dll assembly. That assembly is already loaded when Package Explorer runs. Click Close and you’re done.
+5. Next, you need to register your plugin with NuGet Package Explorer. Open Package Explorer, go to Tools menu and click on the Plugin Manager command. In the Plugin Manager dialog, click the Add button and select your NuGet package.  Click Close and you’re done.
 
 [[/images/pluginmanager.png]]
 
